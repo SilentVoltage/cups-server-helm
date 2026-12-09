@@ -20,7 +20,7 @@ permissions:
 env:
   CHART_DIR: charts/cups-server
   GHCR_REPOSITORY: ${{ vars.GHCR_REPOSITORY }}
-  HELM_VERSION: "v3.22.1"
+  HELM_VERSION: "v3.22.2"
   HELM_UNITTEST_VERSION: "0.8.2"
   HELM_DOCS_VERSION: "1.15.1"
   KUBECONFORM_VERSION: "v0.8.0"
